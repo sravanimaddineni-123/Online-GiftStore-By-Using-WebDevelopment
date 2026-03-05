@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy your Gofts Here</title>
+    <!-- <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.1/css/fontawesome.min.css"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        #header{
+    display: flex;
+    align-items: center;
+    justify-content:space-between ;
+    padding:20px 80px ;
+    background-color: hsl(45, 6%, 86%);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+    z-index: 999;
+    position: sticky;
+    top: 0;
+    left: 0;
+}
+#navbar{
+    display: flex;
+    align-items: center;
+    justify-content:center ;
+}
+#navbar li{
+    list-style:none ;
+    padding: 0 20px;
+}
+#navbar li a{
+    text-decoration: none;
+    font-size: 24px;   /* 🔥 BIGGER TEXT */
+    font-weight: 700;
+    color: black;
+    transition: 0.3s ease;
+    position: relative;
+}
+#navbar li a:hover,
+#navbar li a.active{
+    color:rgb(11, 11, 11);
+}
+#navbar li a.active::after,
+#navbar li a:hover::after{
+    content:"";
+    width:30%;
+    height: 2px;
+    background:#050101 ;
+    position: absolute;
+    bottom:-2px ;
+    left: 2px;
+    right:20px;
+}
+.container{
+    max-width: 1170px;
+    background-color:hsl(0, 5%, 69%) ;
+    margin: auto;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+.footer{
+    background-color: hsl(0, 5%, 69%);
+    padding: 70px 0;
+}
+.footer-col{
+    width: 25%;
+    padding: 0 15px;
+}
+.footer-col h4{
+    font-size: 18px;
+    color: white;
+    text-transform: capitalize;
+    margin-bottom: 30px;
+    font-weight: 500;
+    position: relative;
+}
+.footer-col h4::before{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    background-color: rgb(11, 11, 11);
+    height: 2px;
+    box-sizing: border-box;
+    width: 50px;
+}
+.footer-col ul li:not(:last-child){
+    margin-bottom: 10px;
+}
+.footer-col ul li a{
+    font-size: 16px;
+    text-transform:capitalize ;
+    color: rgb(13, 13, 13);
+    text-decoration: none;
+    font-weight: 300;
+    color: #0f0e0e;
+    display: block;
+    transition: all 0.3s ease;
+}
+.footer-col ul li a:hover{
+    color: aliceblue;
+    padding-left: 10px;
+}
+
+.searchbar,input[type=text]{
+    font-size: 17px;
+  width: 300px;
+  height: 30px;
+}
+
+
+   
+.section-p1{
+    display: flex;
+}
+#homeimages1 fieldset{
+    border-color: white;
+}
+.fe-box{
+    flex: 33.33%;
+    padding: 5px;
+}
+.image-slideshow {
+  width: 100%;
+  position: relative;
+  margin: auto;
+}
+.slideshow1 fieldset{
+    border-color: white;
+}
+img {
+  max-width: 100%;
+}
+    .fade {
+      animation-name: fade;
+      animation-duration: 2s;
+    }  
+    @keyframes fade {
+      from {opacity: .4}
+      to {opacity: 1}
+    }
+    #homeimages,fieldset{
+        background-color: white;
+    }
+    #homeimages ,#feature,.fe-box,img{
+        border-radius: 0px;
+    }
+    
+    
+    .recommended-container {
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 10px;
+}
+
+.recommended-scroll {
+  display: flex;
+  gap: 16px;
+}
+
+.recommended-scroll .fe-box {
+  flex: 0 0 auto;
+  width: 150px;
+  background-color: #f4f4f4;
+  text-align: center;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+.recommended-scroll .fe-box button {
+  width: 100%;
+  padding: 5px;
+  background-color: gold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+ 
+   
+   </style>
+
+   
+</head>
+<body>
+    <section id="header">
+        <a href="main.html"><img src="logo.jpg" alt="" style="width: 60" height="50"></a>
+          <form class="searchbar">
+            <div class="search">
+            <input type="text" placeholder="Search Gifts.." name="search">
+            </div>
+        </div>
+                
+          </form>
+        <div>
+            <ul id="navbar">
+                <!-- <li><a href="index.html" class="active"><i class="fa fa-house"></i><br></a></li> -->
+                <li><a href="projectlogin.html">Login</a></li>
+                <li><a href="projectsignup.html">SignUp</a></li>
+                <li><a href="contactus.html"><i class="fa-solid fa-phone"></i></a></li>
+                <li><a href="Visitlist.html"><i class="fa fa-heart"></i></a></li>
+                <li><a href="Add To cart.html"><i class="fa fa-cart-shopping"></i></a></li>
+                <li><a href="welcome page.html"><i class="fa fa-user"></i></a></li>
+            </ul>
+        </div>
+    </section><br>
+    <form action="" id="homeimages1">
+        <fieldset>
+        <section id="feature" class="section-p1">
+            <div class="fe-box">
+                <a href="Lovely teaddyBears.html"><img style="width:100px;height:100px;border-radius: 50px;"src="https://www.fnp.com/images/pr/l/v20220902084718/huggable-teddy-bear-with-bow_1.jpg"  ></a>
+                <h3>TEDDY BEARS</h3>
+            </div>
+            <div class="fe-box">
+                <a href="#"><img style="width:100px;height:100px;border-radius: 50px;"src="https://www.fnp.com/images/pr/l/v20221031130643/personalised-cushion-for-her_1.jpg"></a>
+                <h3>BIRTHDAY CUSHOINS </h3>
+            
+            </div>
+            <div class="fe-box">
+               
+                <img style="width:100px;height:100px;border-radius: 50px;"src="https://www.fnp.com/images/pr/l/v20221003124153/birthday-girl-personalised-mug_1.jpg"  >
+                <h3>MAGIC MUGS</h3>
+          
+            </div>
+            <div class="fe-box">
+                <img style="width:100px;height:100px;border-radius: 50px;"src="https://www.fnp.com/images/pr/l/v20230525124901/birthday-surprise-explosion-box_1.jpg"  >
+                <h3>BIRTHDAY HAMPERS</h3>
+            </div>
+            <div class="fe-box">
+               <a href="keychains.html"><img style="width:100px;height:100px;border-radius: 50px;"src="https://www.fnp.com/images/pr/l/v20230918100425/personalised-led-round-keychain_1.jpg"  ></a>
+                <h3>KEYCHAINS</h3>
+            </div>
+            <div class="fe-box">
+                <img style="width:100px;height:100px;border-radius: 50px;"src="https://www.fnp.com/images/pr/l/v20230606073931/neon-glowing-birthday-memories_1.jpg"  >
+                <h3>LIGTHING FRAMES</h3>
+            </div>
+            <div class="fe-box">
+                <img style="width:100px;height:100px;border-radius: 50px;"src="https://www.fnp.com/images/pr/l/v20230119111734/personalised-memory-lane-collage-photo-frame_1.jpg"  >
+                <h3>PHOTO FRAMES</h3>
+            </div>
+            <div class="fe-box">
+                <img style="width:100px;height:100px;border-radius: 50px;"src="https://www.fnp.com/images/pr/l/v20230112121110/gorgeous-green-stones-jewellery-set_1.jpg"  >
+                <h3>JEWELLERY</h3>
+            </div>
+            <div class="fe-box">
+              <a href="idols.html"> <img style="width:100px;height:100px;border-radius: 50px;"src="https://www.fnp.com/images/pr/s/v20230522120611/iron-ganesha-tlight-candle-stand_1.jpg"  ></a>
+                <h3>GOD IDOLS</h3>
+            </div>
+
+        </section>
+    </fieldset>
+    </form><br><br>
+    <form action="" class="slideshow1">
+        <fieldset>
+        <body></body>
+</html>
+        <html>
+            <head></head>
+          <body> 
+            
+            <div class="image-slideshow">
+                <div class="image fade">
+                <img src="https://cdnnew.igp.com/f_auto,q_auto:eco,t_pnopt32prodlp/banners/personalizedgifts_d_banners_5_1764571690795"  alt="Mountain Top">
+                </div>        
+                <div class="image fade">
+                <img src="gift2.webp" alt="Palm Trees">
+                </div>        
+                <div class="image fade">
+                <img src="https://cdnnew.igp.com/f_auto,q_auto:eco,t_pnopt32prodlp/banners/corporategifts_d_banners_5_1769504364268" alt="Neon Sign">
+                </div>
+                <div class="image fade">
+                  <img src="https://cdnnew.igp.com/f_auto,q_auto:eco,t_pnopt32prodlp/banners/anniversary_d_banners_5_1764571652983" alt="Neon Sign">
+                  </div>
+                  <div class="image fade">
+                    <img src="https://cdnnew.igp.com/f_auto,q_auto:eco,t_pnopt32prodlp/banners/flowers_d_banners_5_1764746724866" alt="Neon Sign">
+                  </div>
+              </div>
+            <script>
+                let index = 0;
+        displayImages();
+        function displayImages() {
+          let i;
+          const images = document.getElementsByClassName("image");
+          for (i = 0; i < images.length; i++) {
+            images[i].style.display = "none";
+          }
+          index++;
+          if (index > images.length) {
+            index = 1;
+          }
+          images[index-1].style.display = "block";
+          setTimeout(displayImages, 2000); 
+        }
+    </script>
+    </fieldset>
+    </form><br><br>
+    <h1 style="text-align: center; color: brown;">Recommended For You</h1><br>
+
+<div class="recommended-container">
+  <div class="recommended-scroll">
+    <div class="fe-box">
+      <a href="buddha.html"><img src="buddha.webp" alt="Buddha" style="width:100px;height:100px;"></a>
+      <p>Lord Buddha Idol<br><b>&#8377;945</b></p>
+      <h6><a href="buddha.html"><button>BUY NOW</button></a></h6>
+    </div>
+    <div class="fe-box">
+      <a href="flowerteddy.html"><img src="flowerteddy1-1.webp" alt="Flower Teddy" style="width:100px;height:100px;"></a>
+      <p>Flowers Teddy<br><b>&#8377;400</b></p>
+      <h6><a href="flowerteddy.html"><button>BUY NOW</button></a></h6>
+    </div>
+    <div class="fe-box">
+      <a href="krishna.html"><img src="krishna1.webp" alt="Krishna" style="width:100px;height:100px;"></a>
+      <p>Lord Krishna<br><b>&#8377;300</b></p>
+      <h6><a href="krishna.html"><button>BUY NOW</button></a></h6>
+    </div>
+    <div class="fe-box">
+      <a href="ganesh.html"><img src="ganesh.jpg" alt="Ganesha" style="width:100px;height:100px;"></a>
+      <p>Devine Ganesha<br><b>&#8377;500</b></p>
+      <h6><a href="ganesh.html"><button>BUY NOW</button></a></h6>
+    </div>
+
+   <div class="fe-box">
+      <a href="macrame.html"><img src="macramekeychain.webp" alt="macramekeychain" style="width:100px;height:100px;"></a>
+      <p>Devine Ganesha<br><b>&#8377;500</b></p>
+      <h6><a href="macrame.html"><button>BUY NOW</button></a></h6>
+    </div>
+
+    <div class="fe-box">
+      <a href="buddha.html"><img src="buddha.webp" alt="Ganesha" style="width:100px;height:100px;"></a>
+      <p>Devine Ganesha<br><b>&#8377;500</b></p>
+      <h6><a href="bu.html"><button>BUY NOW</button></a></h6>
+    </div>
+
+    <div class="fe-box">
+      <a href="ganesh.html"><img src="ganesh.jpg" alt="Ganesha" style="width:100px;height:100px;"></a>
+      <p>Devine Ganesha<br><b>&#8377;500</b></p>
+      <h6><a href="ganesh.html"><button>BUY NOW</button></a></h6>
+    </div>
+  </div>
+</div>
+
+       
+    <footer style="background-color: #c3b8b8;">
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="footer-col">
+                    <ul>
+                        <h2>Policy Info</h2>
+                        <p><a href="#"><li>Terms & Conditions</li></a></p>
+                        <p><a href="#"><li>Privacy Policy</li></a></p>
+                        <p><a href="#"><li>Terms of Use</li></a></p>
+                  
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <ul>
+                        <h2>Follow Us</h2>
+                        <p><a href=""><li>Facebook</li><i class="fa-brands fa-facebook"></i></a></p>
+                        <p><a href=""><li>YouTube</li><i class="fa-brands fa-youtube"></i></a></p>
+                        <p><a href=""><li>Instagram</li><i class="fa-brands fa-instagram"></i></a></p>
+                        <p><a href=""><li>Mail id</li><i class="fa fa-envelope"></i></a></p>
+                        
+                    </ul>               
+                </div>
+                <div class="footer-col">
+                    <ul>
+                        <h2>Help </h2>
+                        <p><a href=""><li>Payments</li></a></p>
+                        <p><a href=""><li>Shipping</li></a></p>
+                        <p><a href=""><li>Cancellation & Returns</li></a></p>
+                        <p><a href=""><li>FAQ</li></a></p>
+                       
+                    </ul>                
+                </div>
+                <div class="footer-col">
+                    <ul>
+                        <h2>Address</h2>
+                       <li>Gift Shop Internet Private Limited,</li>
+                        <li>Building In Kalakada,</li>
+                        
+                        <li>KALAKADA 517236</li>
+                        <li>India</li>
+                        <li>Telephone: +91 9392993026</li>
+                    </ul>                
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
